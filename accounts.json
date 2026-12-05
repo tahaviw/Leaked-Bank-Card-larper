@@ -1,0 +1,102 @@
+{
+  "f94d977e-b65b-4bb5-8cd1-4dcf43c66a67": {
+    "id": "f94d977e-b65b-4bb5-8cd1-4dcf43c66a67",
+    "accountNumber": "417354-38832296",
+    "routingNumber": "239-3",
+    "holderName": "John Doe",
+    "currency": "USD",
+    "balance": 100,
+    "createdAt": "2026-12-04T17:43:58.752Z",
+    "lastUpdated": "2026-12-04T17:43:58.755Z"
+  },
+  "7cd460c5-0da2-4023-87fd-69d9afeba8ed": {
+    "id": "7cd460c5-0da2-4023-87fd-69d9afeba8ed",
+    "accountNumber": "560864-60075946",
+    "routingNumber": "945-8",
+    "cardNumber": "4203202831080",
+    "holderName": "John Doe",
+    "currency": "USD",
+    "balance": 100,
+    "createdAt": "2026-12-04T17:44:20.718Z",
+    "lastUpdated": "2026-12-04T17:44:20.719Z"
+  },
+  "a988e80c-cb0c-4b2a-b4a8-67bb8510302c": {
+    "id": "a988e80c-cb0c-4b2a-b4a8-67bb8510302c",
+    "accountNumber": "432667-65744779",
+    "routingNumber": "554-1",
+    "cardNumber": "4281820580247",
+    "holderName": "Alice Johnson",
+    "currency": "USD",
+    "balance": 1000,
+    "createdAt": "2026-12-04T17:46:29.270Z",
+    "lastUpdated": "2026-12-04T17:46:29.274Z"
+  },
+  "71fe527a-b7cd-49a7-afa4-e1eaed4286a6": {
+    "id": "71fe527a-b7cd-49a7-afa4-e1eaed4286a6",
+    "accountNumber": "589160-21742191",
+    "routingNumber": "965-4",
+    "cardNumber": "4716603402420",
+    "holderName": "Alice Johnson",
+    "currency": "USD",
+    "balance": 1000,
+    "createdAt": "2026-12-04T17:47:14.661Z",
+    "lastUpdated": "2026-12-04T17:47:14.664Z",
+    "failedAttempts": 0
+  },
+  "d455f4bd-ac2b-4a6f-af24-2e9c99c5c3db": {
+    "id": "d455f4bd-ac2b-4a6f-af24-2e9c99c5c3db",
+    "accountNumber": "418654-29085976",
+    "routingNumber": "1056-2",
+    "cardNumber": "4080941598225",
+    "holderName": "Test Holder",
+    "currency": "USD",
+    "balance": 500,
+    "createdAt": "2026-12-04T17:49:29.509Z",
+    "lastUpdated": "2026-12-04T17:49:29.511Z",
+    "failedAttempts": 0
+  },
+  "658e150f-b3f9-44cc-b02f-8db4cb4d0663": {
+    "id": "658e150f-b3f9-44cc-b02f-8db4cb4d0663",
+    "accountNumber": "612569-74819068",
+    "routingNumber": "726-3",
+    "cardNumber": "4753172028327",
+    "holderName": "Alex breff",
+    "currency": "USD",
+    "balance": 0,
+    "createdAt": "2026-12-04T18:01:10.357Z",
+    "lastUpdated": "2026-12-04T18:01:10.359Z"
+  },
+  "09b60927-f6a5-4438-8888-d25e1092ade4": {
+    "id": "09b60927-f6a5-4438-8888-d25e1092ade4",
+    "accountNumber": "596566-37351037",
+    "routingNumber": "1041-3",
+    "cardNumber": "4587225578865",
+    "holderName": "Agim Fatmir",
+    "currency": "USD",
+    "balance": 0,
+    "createdAt": "2026-12-04T18:03:09.682Z",
+    "lastUpdated": "2026-12-04T18:03:09.682Z"
+  },
+  "fe495bc8-0c63-4a89-ae30-0d32a3710cf1": {
+    "id": "fe495bc8-0c63-4a89-ae30-0d32a3710cf1",
+    "accountNumber": "863007-99021272",
+    "routingNumber": "256-2",
+    "cardNumber": "4540620750254",
+    "holderName": "Tom Hash",
+    "currency": "7800",
+    "balance": 3555,
+    "createdAt": "2026-12-04T18:25:05.662Z",
+    "lastUpdated": "2026-12-04T18:25:05.662Z"
+  },
+  "529cff0a-d8e8-4056-a9fc-2714503697e9": {
+    "id": "529cff0a-d8e8-4056-a9fc-2714503697e9",
+    "accountNumber": "166466-20189271",
+    "routingNumber": "381-0",
+    "cardNumber": "4754854727561",
+    "holderName": "tutu",
+    "currency": "USD",
+    "balance": 5555,
+    "createdAt": "2026-12-05T22:37:27.525Z",
+    "lastUpdated": "2026-12-05T22:37:27.527Z"
+  }
+}
