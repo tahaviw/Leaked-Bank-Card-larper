@@ -28,7 +28,12 @@ This CLI tool provides banking operations through a terminal interface with colo
 Run the CLI tool:
 
 ```
-node cli.js
+npm run bot
+```
+Or Run :
+
+```
+node index
 ```
 
 ## Menu Options
